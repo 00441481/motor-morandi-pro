@@ -1,0 +1,6 @@
+openseespy==3.8.0.0
+numpy>=2.0
+pandas>=2.0
+openpyxl>=3.1
+plotly>=6.0
+streamlit>=1.50
